@@ -75,9 +75,11 @@ Drag an item from one avatar's A0 inventory into another avatar A1. Have a third
 #### Box MCT -C -M ####
 This test involves 2 transfers with removal of privileges in between, and checks that there are no escalation of privileges at the end. Avatar A0 starts with a MCT box inworld, which is then taken to and edited in inventory, removing the Copy permission (-C). A0 gives the object to A1.
 * Assert: Shown permissions in A1's inventory are MT (no copy)
+
 Edit the object in A1's inventory, removing the Modify permission (-M). Give it to A2.
 * Assert: A1 loses the object (because it is no copy)
 * Assert: Shown permissions on A2's inventory are T (no copy)(no modify)
+
 Edit object's properties in A2's inventory.
 * Assert: A2 has no right to change Next Owner permissions
 
