@@ -42,13 +42,24 @@ Drag an item from one avatar's A0 inventory into another avatar A1. Have a third
 * Assert: A1 can rez object inworld and keep it in inventory too
 * Assert: Shown permissions of object for A1 are "you can modify this object"
 * Assert: A1 can take a copy of object into inventory
-* Assert: Shown permissions of copy in A1's inventory as MC
+* Assert: Shown permissions of copy in A1's inventory as MCT
 * Assert: A1 can rez the taken copy in world
 * Assert: The new copy inworld is also MCT "You can modify this object"
 * Assert: A1 can duplicate object inworld
 * Assert: A1 can give the object and its copy to A0 or A2
 * Assert: A0 and A2 cannot take a copy of the object
 #### Box MT ####
+* Assert: Shown permissions of object in A1's inventory are MT, (no copy)
+* Assert: A1 can rez object inworld but loses it in inventory
+* Assert: Shown permissions of object for A1 are "you can modify this object"
+* Assert: A1 cannot duplicate object inworld
+* Assert: A0 and A2 cannot take a copy of the object
+* Assert: A1 cannot take a copy of the object into inventory
+* Assert: A1 can take the object into inventory, but it derezzes from inworld
+* Assert: Shown permissions of taken object in A1's inventory as MT
+* Assert: A1 can give the object to A2, but it loses it from inventory
+* Assert: Shown permissions in A2's inventory as MT
+* Assert: A2 can rez the object but it loses it from inventory
 #### Box T ####
 
 ### Item: Multi-part object ###
