@@ -73,8 +73,7 @@ Drag an item from one avatar's A0 inventory into another avatar A1. Have a third
 * Assert: Shown permissions in A2's inventory as T
 * Assert: A2 can rez the object but it loses it from inventory
 #### Box MCT -C -M ####
-This tests 2 transfers with removal of privileges in between
-A0 starts with a MCT box inworld, which is then taken to and edited in inventory, removing the Copy permission (-C). The existing object Box MCT -C -T already has gone through that. A0 gives the object to A1.
+This test involves 2 transfers with removal of privileges in between, and checks that there are no escalation of privileges at the end. Avatar A0 starts with a MCT box inworld, which is then taken to and edited in inventory, removing the Copy permission (-C). A0 gives the object to A1.
 * Assert: Shown permissions in A1's inventory are MT (no copy)
 Edit the object in A1's inventory, removing the Modify permission (-M). Give it to A2.
 * Assert: A1 loses the object (because it is no copy)
