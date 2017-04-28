@@ -5,7 +5,7 @@ Drag an item from one avatar's A0 inventory into another avatar A1. Have a third
 
 ### Item Single object ###
 #### Box C ####
-* Assert: Shown permissions of object in A1's inventory are just C
+* Assert: Shown permissions of object in A1's inventory are just C, i.e. (no modify)(notransfer)
 * Assert: A1 can rez object inworld and keep it in inventory too
 * Assert: Shown permissions of object for A1 are "you cannot modify this object"
 * Assert: A1 can take a copy of object into inventory
