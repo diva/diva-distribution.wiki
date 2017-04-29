@@ -1,4 +1,4 @@
-## Direct Transfers ##
+# Direct Transfers #
 Drag an item from one avatar's A0 inventory into another avatar A1. Have a third avatar A2 in the scene.
 ### Item: Wearable ###
 ### Item: Script ###
@@ -86,7 +86,7 @@ Edit object's properties in A2's inventory.
 ### Item: Multi-part object ###
 ### Item: Container object ###
 
-## Inworld Transfers ##
+# Inworld Transfers #
 
 ### Simple Container Box ###
 A0 creates a container box, MCT, and places another MCT box inside. Then sets the container box as "Anyone can copy." But the inside box does not have "Anyone can copy" checked. A1 right clicks to take copy.
@@ -95,7 +95,7 @@ A0 creates a container box, MCT, and places another MCT box inside. Then sets th
 Do the same thing, but now the inside box also has "Anyone can copy" permission.
 * Assert: A1 sees Take Copy as option
 
-## Indirect Transfers ##
+# Indirect Transfers #
 All these tests involve an intermediary seller object of some sort.
 
 ### Seller of MT Object, with Additional Transfer ###
@@ -116,3 +116,10 @@ A1 then edits the received box in inventory and removes the Copy permission, mak
 ### llGiveInventory ###
 A0 creates a box with [this script](http://wiki.secondlife.com/wiki/LlGiveInventoryList) inside, and adds boxes of several permissions inside. A1 clicks this object.
 * Assert: Objects received by A1 honor the permissions set by A0.
+
+# Object Inventory #
+
+### Remove rights of item inside object inventory ###
+A0 creates a box T, places an MCT box inside. In object inventory, edit the properties of the inside box and remove the C permission. Set the outside box to "Everyone can Copy." A1 takes copy. Also, A0 gives the container box to A1. In both cases:
+* Assert: the inside object is MT (no copy)
+* Assert: the container box is T (no copy)(no modify)
