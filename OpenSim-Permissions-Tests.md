@@ -89,8 +89,11 @@ Edit object's properties in A2's inventory.
 ## Inworld Transfers ##
 
 ### Simple Container Box ###
-A0 creates a box, MCT, and places another MCT box inside. Then sets the container box as "Anyone can copy." A1 right clicks to take copy.
-* **_ Assert: A1 sees Take Copy as option_**
+A0 creates a container box, MCT, and places another MCT box inside. Then sets the container box as "Anyone can copy." But the inside box does not have "Anyone can copy" checked. A1 right clicks to take copy.
+* Assert: A1 does not see Take Copy as option
+
+Do the same thing, but now the inside box also has "Anyone can copy" permission.
+* Assert: A1 sees Take Copy as option
 
 ## Indirect Transfers ##
 All these tests involve an intermediary seller object of some sort.
