@@ -86,6 +86,12 @@ Edit object's properties in A2's inventory.
 ### Item: Multi-part object ###
 ### Item: Container object ###
 
+## Inworld Transfers ##
+
+### Simple Container Box ###
+A0 creates a box, MCT, and places another MCT box inside. Then sets the container box as "Anyone can copy." A1 right clicks to take copy.
+**_* Assert: A1 sees Take Copy as option_**
+
 ## Indirect Transfers ##
 All these tests involve an intermediary seller object of some sort.
 
