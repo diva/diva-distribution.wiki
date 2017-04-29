@@ -93,7 +93,7 @@ All these tests involve an intermediary seller object of some sort.
 A0 creates a full perms Box MCT, takes it to inventory, edits the object in inventory and removes the Copy permission, making it an MT Box. Then creates a seller object, places this MT Box inside, and sets the contents of the seller box for sale. A1 clicks the seller to buy the content.
 * Assert: Box MT in A1's inventory is MT (no copy)
 
-A1 then gives this MT Box to A2.
+A1 then gives this MT Box to A2 directly (no seller).
 * Assert: The box is deleted from A1's inventory
 * **_Assert: The MT Box in A2's inventory is MT (no copy)_**
 
