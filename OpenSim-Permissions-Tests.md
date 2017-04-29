@@ -106,9 +106,13 @@ A1 then gives this MT Box to A2 directly (no seller).
 * Assert: The box is deleted from A1's inventory
 * Assert: The MT Box in A2's inventory is MT (no copy)
 
-### 2-seller Chain with Change in Permissions ###
+### 2-Seller Chain with Change in Permissions ###
 A0 creates a full perms Box MCT, takes it to inventory. Then creates another box (Seller), places the first box inside this one, and puts the contents for sale. A1 clicks the seller to buy the content.
 * Assert: Box MCT in A1's inventory is MCT
 
 A1 then edits the received box in inventory and removes the Copy permission, making it a MT Box. Then creates another box, a seller, places this MT Box inside, and puts the contents for sale. A2 clicks this seller to buy the content.
 * Assert: Box MT in A2's inventory is MT (no copy)
+
+### llGiveInventory ###
+A0 creates a box with [this script](http://wiki.secondlife.com/wiki/LlGiveInventoryList) inside, and adds boxes of several permissions inside. A1 clicks this object.
+* Assert: Objects received by A1 honor the permissions set by A0.
