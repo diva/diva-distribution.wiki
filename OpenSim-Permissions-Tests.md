@@ -104,7 +104,7 @@ A0 creates a full perms Box MCT, takes it to inventory, edits the object in inve
 
 A1 then gives this MT Box to A2 directly (no seller).
 * Assert: The box is deleted from A1's inventory
-* **_Assert: The MT Box in A2's inventory is MT (no copy)_**
+* Assert: The MT Box in A2's inventory is MT (no copy)
 
 ### 2-seller Chain with Change in Permissions ###
 A0 creates a full perms Box MCT, takes it to inventory. Then creates another box (Seller), places the first box inside this one, and puts the contents for sale. A1 clicks the seller to buy the content.
