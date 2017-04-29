@@ -85,3 +85,13 @@ Edit object's properties in A2's inventory.
 
 ### Item: Multi-part object ###
 ### Item: Container object ###
+
+## Indirect Transfers ##
+All these tests involve an intermediary seller object of some sort.
+
+### 2-seller Chain with Change in Permissions ###
+A0 creates a full perms Box MCT, takes it to inventory. Then creates another box (Seller), places the first box inside this one, and puts the contents for sale. A1 clicks the seller to buy the content.
+* Assert: Box MCT in A1's inventory is MCT
+
+A1 then edits the received box in inventory and removes the Copy permission, making it a MT Box. Then creates another box, a seller, places this MT Box inside, and puts the contents for sale. A2 clicks this seller to buy the content.
+* Assert: Box MT in A2's inventory is MT (no copy)
