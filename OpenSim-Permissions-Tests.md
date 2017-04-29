@@ -89,6 +89,14 @@ Edit object's properties in A2's inventory.
 ## Indirect Transfers ##
 All these tests involve an intermediary seller object of some sort.
 
+### Single Step Seller MT Object, with Transfer ###
+A0 creates a full perms Box MCT, takes it to inventory, edits the object in inventory and removes the Copy permission, making it an MT Box. Then creates a seller object, places this MT Box inside, and sets the contents of the seller box for sale. A1 clicks the seller to buy the content.
+* Assert: Box MT in A1's inventory is MT (no copy)
+
+A1 then gives this MT Box to A2.
+* Assert: The box is deleted from A1's inventory
+* **_Assert: The MT Box in A2's inventory is MT (no copy)_**
+
 ### 2-seller Chain with Change in Permissions ###
 A0 creates a full perms Box MCT, takes it to inventory. Then creates another box (Seller), places the first box inside this one, and puts the contents for sale. A1 clicks the seller to buy the content.
 * Assert: Box MCT in A1's inventory is MCT
