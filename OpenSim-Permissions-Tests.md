@@ -123,3 +123,8 @@ A0 creates a box with [this script](http://wiki.secondlife.com/wiki/LlGiveInvent
 A0 creates a box T, places an MCT box inside. In object inventory, edit the properties of the inside box and remove the C permission. Set the outside box to "Everyone can Copy." A1 takes copy. Also, A0 gives the container box to A1. In both cases:
 * Assert: the inside object is MT (no copy)
 * Assert: the container box is T (no copy)(no modify)
+
+### Remove rights of item inside seller object inventory ###
+A0 creates a box T, places an MCT box inside. In object inventory, edit the properties of the inside box and remove the C permission. Set the outside box to "sell contents." A1 clicks the seller to buy the object.
+* Assert: A1 receives the object
+* Assert: the received object is MT (no copy)
