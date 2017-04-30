@@ -1,11 +1,8 @@
 These test scripts target **Next Owner** permissions Modify (**M**), Copy (**C**), and Transfer (**T**). As such, they all involve an item being transferred at least once, and possibly more, from one avatar to another, either directly or indirectly.
 
 # Direct Transfers #
-Drag an item from one avatar's A0 inventory into another avatar A1. Have a third avatar A2 in the scene.
-### Item: Wearable ###
-### Item: Script ###
-
-### Item Single object ###
+A0 creates an item, sets it to a given combination of Next Owner permissions. If it's an object, takes it into inventory. Then drags the item from inventory into another avatar A1. A third avatar A2 is in the scene.
+### Item: Single object ###
 #### Box C ####
 * Assert: Shown permissions of object in A1's inventory are just C, i.e. (no modify)(no transfer)
 * Assert: A1 can rez object inworld and keep it in inventory too
@@ -87,6 +84,8 @@ Edit object's properties in A2's inventory.
 
 ### Item: Multi-part object ###
 ### Item: Container object ###
+### Item: Wearable ###
+### Item: Script ###
 
 # Inworld Transfers #
 
