@@ -1,3 +1,5 @@
+These test scripts target **Next Owner** permissions Modify (**M**), Copy (**C**), and Transfer (**T**). As such, they all involve an item being transferred at least once, and possibly more, from one avatar to another, either directly or indirectly.
+
 # Direct Transfers #
 Drag an item from one avatar's A0 inventory into another avatar A1. Have a third avatar A2 in the scene.
 ### Item: Wearable ###
